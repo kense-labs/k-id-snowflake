@@ -2,6 +2,11 @@
 
 All notable changes to `k-id-snowflake` follow [SemVer 2.0.0](https://semver.org/) and the K ecosystem versioning policy.
 
+## [0.3.0] - 2026-12-21
+
+### Added
+- Added `compose`, `timestamp_ms`, `node_id`, `sequence_num`, `format_dec`, and `parse_dec` public APIs.
+
 ## [0.2.2] - 2026-12-21
 
 ### Performance & Verification

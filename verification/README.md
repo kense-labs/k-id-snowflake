@@ -1,19 +1,19 @@
 # 有限域契约验证
 
-- 实现提交 `37a52b17812cb1f7cb5313102d49c7bbcb33caaa`，工具 `k v0.8.5 (runtime 05df1a2ae2ee)`
+- 实现提交 `31c21702cc13d4ad4923a1b98e3cf873846dda58`，工具 `k v0.8.5 (runtime 05df1a2ae2ee)`
 - [端到端程序](../tests/e2e.k) 通过。验证范围为采用 41 位毫秒差、10 位节点和 12 位序号，调用者提供纪元与当前时刻。支持解码，同毫秒序号用尽或时钟倒退时拒绝并保留状态。节点分配、并发、重启持久化和全局唯一性由外部管理，不作为安全随机数。
-- [独立判据及枚举](model.k) 生成 168 个观察值，期望为真的有 44 个，为假的有 124 个。
+- [独立判据及枚举](model.k) 生成 169 个观察值，期望为真的有 45 个，为假的有 124 个。
 - 输入边界为六种节点、七个时刻与四种已有序号，使用十进制乘加独立核对编码、还原、回退及错误优先级。端到端另测同毫秒全部 4096 个序号、耗尽恢复、最大编号与解码溢出。
-- 契约文件 SHA-256 为 `19e05da324073789acbc0b6f0c6a8e0cf1ca39f58c4191920f56fb05095073a3`。
+- 契约文件 SHA-256 为 `5b737719b1fa67aa1aecf0ca33ab49649b32cb43ba736352de96b69320a7da15`。
 
 ## 结果
 
 ```text
-states: 335 generated, 168 distinct, 0 left on queue, depth 2
-actions (times enabled): Done=167 Evaluate=167
-VERDICT: PASS
 states: 337 generated, 169 distinct, 0 left on queue, depth 2
 actions (times enabled): Done=168 Evaluate=168
+VERDICT: PASS
+states: 339 generated, 170 distinct, 0 left on queue, depth 2
+actions (times enabled): Done=169 Evaluate=169
 VERDICT: PASS
 ```
 
